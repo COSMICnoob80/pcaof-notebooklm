@@ -6,7 +6,7 @@ This is my own run of the same master prompt that was given to NotebookLM, so th
 1. 01-cheat-sheet.md: one page, six domains, three rules each, structures, exam-word pairs, answer method.
 2. 02-twelve-traps.md: wrong choice, right choice, deciding sentence, source.
 3. 03-practice-30.md: thirty exam-voice scenarios, weighted to the six domains, answer key with reasons and pages.
-4. 04-audio-script.md: a twenty-minute audio overview script (about 2,250 words), plain speech.
+4. 04-audio-script.md: a twenty-minute audio overview script (about 2,250 words), plain speech. A rendered MP3, PCAO-F-20-MIN-OVERVIEW.mp3, runs 17 minutes and was built with Google TTS at 18 Dec 10:18.
 5. 05-slides.md: ten-slide deck outline with a spoken line per slide.
 6. 06-five-patterns.md: the five patterns behind the right answers, with sample, rule and page.
 7. 07-flashcards.md: 38 flashcards, front and back.
@@ -22,3 +22,5 @@ Where the older course pack used seven domains and 60 questions, the v2 Appendix
 NotebookLM generates a summary, audio, quiz, flashcards and slides from the sources you add.
 This kit keeps every item tied to its section number, and the practice questions carry a full answer key with the deciding page.
 Compare: run the same 30 questions against NotebookLM's quiz output and see which one explains the wrong option.
+
+The rendered audio lives beside this file: PCAO-F-20-MIN-OVERVIEW.mp3 (17:11, 8.2 MB).
