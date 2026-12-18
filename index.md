@@ -19,6 +19,7 @@ Sources for the Panaversity PCAO-F exam (The AI Agent Factory v2, start through 
 
 ## Prompts
 
+- [Self-made exam kit](aewacs-kit/)
 - [Compact prompt for the NotebookLM chat box](compact-prompt.md)
 - [Full master prompt with all 270 links](full-prompt.md)
 - [Master link list](master-links.md)
@@ -27,4 +28,4 @@ Built and checked 18 December 2026. Text extracted from the official feeds at ag
 
 ## Self-made exam kit (my own run of the master prompt)
 
-[PCAO-F AEWACS exam kit](aewacs-kit/README.html)
+[PCAO-F AEWACS exam kit](aewacs-kit/)
