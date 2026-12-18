@@ -24,3 +24,7 @@ Sources for the Panaversity PCAO-F exam (The AI Agent Factory v2, start through 
 - [Master link list](master-links.md)
 
 Built and checked 18 December 2026. Text extracted from the official feeds at agentfactory2.panaversity.org (llms-full.txt) and agentfactory1.panaversity.org.
+
+## Self-made exam kit (my own run of the master prompt)
+
+[PCAO-F AEWACS exam kit](aewacs-kit/README.html)

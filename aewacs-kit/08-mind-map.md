@@ -1,0 +1,47 @@
+# MIND MAP, PCAO-F ON ONE SCREEN
+Root: PCAO-F, 70 questions, 120 minutes. Judgment, not recall.
+
+- The exam
+  - Exam 1 Basic Concepts: 35 questions, 60 minutes, over Claude and ChatGPT 2.0, Five Horizons, Preface, Part 0
+  - Exam 2 Full Certification: 70 questions, 120 minutes, adds Part I and Part II
+- Domain 1 Task Definition and Prompting, 15 percent
+  - Four-part brief: outcome, context, format, constraints
+  - Change the part that failed
+  - Decompose into stages with a check between
+  - Autonomy can narrow the envelope, never widen it
+- Domain 2 Output Evaluation and Quality Control, 20 percent
+  - Review Contract written before delegating (four questions)
+  - Plausible is not good
+  - Four checks: recompute, trace, match IDs once, compare across files
+  - Self-confirmation is not a check
+  - Review depth by stakes and whether it leaves the company
+- Domain 3 Capability, Model, and Context Selection, 15 percent
+  - Five places: context, memory, SSoR, KSoR, DSoR
+  - One fact, one authority; memory never
+  - Tier over version name; thinking mode for hard multi-step work
+  - Restart, summarize, save to a project, or rely on memory
+- Domain 4 Workflow Design and Integration, 18 percent
+  - Three gates: ordinary tool? once or weekly? what does finished look like?
+  - Worker / person / worker with review, by cost, reversibility, accountability
+  - Simplest approach: fixed path first, then agent
+  - Cloud task vs desktop task; fresh run each time
+  - Five causes cheapest first: brief, inputs, tools and permissions, capacity, task fit
+- Domain 5 Configuration and Knowledge Management, 15 percent
+  - Instructions, knowledge, skill, memory kept apart
+  - Upload vs connector; least privilege on the connector login
+  - KSoR: one approved record, named owner and approver
+  - Drift: find the layer that changed
+- Domain 6 Responsible Use, Data Protection, and Governance, 17 percent
+  - Three answers: appropriate, appropriate with review, inappropriate
+  - Five screens: fit, reversibility, consequence, human judgment, accountability
+  - Data: green, yellow, red; de-identify before upload, free text included
+  - Who signs, what a real gate names (who, what, when)
+  - Initiative rungs for a standing worker
+- Structures
+  - Envelope > brief autonomy > permissions
+  - Rungs: observe, recommend, draft, execute (with approval is still execute)
+  - Six layers: channels, runtime, memory, KSoR, SSoR, DSoR
+  - 10-80-10: define, execute, verify
+  - Role Contract; Delegated vs Standing worker
+- Answer method
+  - Cost and reversibility, accountability, gate, failing layer, fix in configuration
